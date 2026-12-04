@@ -303,6 +303,6 @@ if __name__ == "__main__":
         print("Copied", dst)
         # repo path may be same mount as /workspace
         repo_dst = f"/agent/repos/cursor_H0/{os.path.basename(src)}"
-        if os.path.abspath(src) != os.path.abspath(repo_dst):
+        if os.path.realpath(src) != os.path.realpath(repo_dst):
             shutil.copy(src, repo_dst)
             print("Copied", repo_dst)
